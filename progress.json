@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:47:47.314Z",
+  "generated_at": "2026-12-15T06:47:49.707Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -218,7 +218,7 @@
       "url": "https://www.deep-ml.com/math-problems/30",
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-08-27T08:13:10.047Z",
-      "last_pushed_at": "2026-08-27T08:13:10.047Z"
+      "last_pushed_at": "2026-12-15T06:47:49.702Z"
     },
     "problem:4": {
       "kind": "problem",
