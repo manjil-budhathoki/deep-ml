@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:47:44.975Z",
+  "generated_at": "2026-12-15T06:47:47.314Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -219,6 +219,32 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-08-27T08:13:10.047Z",
       "last_pushed_at": "2026-08-27T08:13:10.047Z"
+    },
+    "problem:4": {
+      "kind": "problem",
+      "id": "4",
+      "title": "Calculate Mean by Row or Column",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/4",
+      "path": "problems/0004-calculate-mean-by-row-or-column",
+      "first_solved_at": "2026-08-31T05:09:14.774Z",
+      "last_pushed_at": "2026-08-31T05:09:14.774Z",
+      "language": "python",
+      "lines": 10
+    },
+    "problem:5": {
+      "kind": "problem",
+      "id": "5",
+      "title": "Scalar Multiplication of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/5",
+      "path": "problems/0005-scalar-multiplication-of-a-matrix",
+      "first_solved_at": "2026-08-31T05:33:13.406Z",
+      "last_pushed_at": "2026-08-31T05:33:13.406Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
