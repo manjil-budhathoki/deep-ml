@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:47:27.226Z",
+  "generated_at": "2026-12-15T06:47:29.821Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-06-02T11:31:51.492Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:438": {
+      "kind": "problem",
+      "id": "438",
+      "title": "Tensor Parallelism All-Reduce Communication Cost",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/438",
+      "path": "problems/0438-tensor-parallelism-all-reduce-communication-cost",
+      "first_solved_at": "2026-06-30T14:39:52.091Z",
+      "last_pushed_at": "2026-06-30T14:39:52.091Z",
+      "language": "python",
+      "lines": 51
     }
   }
 }
