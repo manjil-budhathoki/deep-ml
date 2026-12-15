@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:47:39.543Z",
+  "generated_at": "2026-12-15T06:47:42.208Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -195,6 +195,19 @@
       "last_pushed_at": "2026-07-07T10:47:18.143Z",
       "language": "sql",
       "lines": 5
+    },
+    "problem:3": {
+      "kind": "problem",
+      "id": "3",
+      "title": "Reshape Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/3",
+      "path": "problems/0003-reshape-matrix",
+      "first_solved_at": "2026-07-21T05:52:12.608Z",
+      "last_pushed_at": "2026-07-21T05:52:12.608Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
