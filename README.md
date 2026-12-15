@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**6** solved · 6 problems · 0 labs · 0 math · 0 intuition
+**15** solved · 15 problems · 0 labs · 0 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,10 +12,19 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Average per group](https://www.deep-ml.com/problems/1108) | easy | 2026-07-07 | [solution](problems/1108-average-per-group) |
+| [Count rows per group](https://www.deep-ml.com/problems/1107) | easy | 2026-07-07 | [solution](problems/1107-count-rows-per-group) |
+| [Filter rows with WHERE](https://www.deep-ml.com/problems/1103) | easy | 2026-07-07 | [solution](problems/1103-filter-rows-with-where) |
 | [Implement ReLU Activation Function](https://www.deep-ml.com/problems/42) | easy | 2026-07-02 | [solution](problems/0042-implement-relu-activation-function) |
 | [Implement SwiGLU activation function](https://www.deep-ml.com/problems/156) | easy | 2026-07-01 | [solution](problems/0156-implement-swiglu-activation-function) |
 | [Matrix-Vector Dot Product](https://www.deep-ml.com/problems/1) | easy | 2026-06-02 | [solution](problems/0001-matrix-vector-dot-product) |
+| [Remove duplicates with DISTINCT](https://www.deep-ml.com/problems/1105) | easy | 2026-07-07 | [solution](problems/1105-remove-duplicates-with-distinct) |
+| [SELECT all rows](https://www.deep-ml.com/problems/1101) | easy | 2026-07-07 | [solution](problems/1101-select-all-rows) |
+| [Select specific columns](https://www.deep-ml.com/problems/1102) | easy | 2026-07-07 | [solution](problems/1102-select-specific-columns) |
+| [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-07-07 | [solution](problems/1104-sort-results-with-order-by) |
+| [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-07-07 | [solution](problems/1106-top-n-with-limit) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-07-01 | [solution](problems/0002-transpose-of-a-matrix) |
+| [Your first JOIN](https://www.deep-ml.com/problems/1109) | easy | 2026-07-07 | [solution](problems/1109-your-first-join) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-07-06 | [solution](problems/0041-simple-convolutional-2d-layer) |
 | [Tensor Parallelism All-Reduce Communication Cost](https://www.deep-ml.com/problems/438) | medium | 2026-06-30 | [solution](problems/0438-tensor-parallelism-all-reduce-communication-cost) |
 

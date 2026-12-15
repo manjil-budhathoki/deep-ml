@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:47:37.184Z",
+  "generated_at": "2026-12-15T06:47:39.543Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -78,6 +78,123 @@
       "last_pushed_at": "2026-07-06T04:52:24.321Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:1101": {
+      "kind": "problem",
+      "id": "1101",
+      "title": "SELECT all rows",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1101",
+      "path": "problems/1101-select-all-rows",
+      "first_solved_at": "2026-07-07T10:40:26.429Z",
+      "last_pushed_at": "2026-07-07T10:40:26.429Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1102": {
+      "kind": "problem",
+      "id": "1102",
+      "title": "Select specific columns",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1102",
+      "path": "problems/1102-select-specific-columns",
+      "first_solved_at": "2026-07-07T10:40:50.137Z",
+      "last_pushed_at": "2026-07-07T10:40:50.137Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1103": {
+      "kind": "problem",
+      "id": "1103",
+      "title": "Filter rows with WHERE",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1103",
+      "path": "problems/1103-filter-rows-with-where",
+      "first_solved_at": "2026-07-07T10:41:21.101Z",
+      "last_pushed_at": "2026-07-07T10:41:21.101Z",
+      "language": "sql",
+      "lines": 4
+    },
+    "problem:1104": {
+      "kind": "problem",
+      "id": "1104",
+      "title": "Sort results with ORDER BY",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1104",
+      "path": "problems/1104-sort-results-with-order-by",
+      "first_solved_at": "2026-07-07T10:42:09.082Z",
+      "last_pushed_at": "2026-07-07T10:42:09.082Z",
+      "language": "sql",
+      "lines": 5
+    },
+    "problem:1105": {
+      "kind": "problem",
+      "id": "1105",
+      "title": "Remove duplicates with DISTINCT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1105",
+      "path": "problems/1105-remove-duplicates-with-distinct",
+      "first_solved_at": "2026-07-07T10:43:05.401Z",
+      "last_pushed_at": "2026-07-07T10:43:05.401Z",
+      "language": "sql",
+      "lines": 5
+    },
+    "problem:1106": {
+      "kind": "problem",
+      "id": "1106",
+      "title": "Top N with LIMIT",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1106",
+      "path": "problems/1106-top-n-with-limit",
+      "first_solved_at": "2026-07-07T10:44:14.540Z",
+      "last_pushed_at": "2026-07-07T10:44:14.540Z",
+      "language": "sql",
+      "lines": 6
+    },
+    "problem:1107": {
+      "kind": "problem",
+      "id": "1107",
+      "title": "Count rows per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1107",
+      "path": "problems/1107-count-rows-per-group",
+      "first_solved_at": "2026-07-07T10:44:55.657Z",
+      "last_pushed_at": "2026-07-07T10:44:55.657Z",
+      "language": "sql",
+      "lines": 5
+    },
+    "problem:1108": {
+      "kind": "problem",
+      "id": "1108",
+      "title": "Average per group",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1108",
+      "path": "problems/1108-average-per-group",
+      "first_solved_at": "2026-07-07T10:45:44.481Z",
+      "last_pushed_at": "2026-07-07T10:45:44.481Z",
+      "language": "sql",
+      "lines": 5
+    },
+    "problem:1109": {
+      "kind": "problem",
+      "id": "1109",
+      "title": "Your first JOIN",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1109",
+      "path": "problems/1109-your-first-join",
+      "first_solved_at": "2026-07-07T10:47:18.143Z",
+      "last_pushed_at": "2026-07-07T10:47:18.143Z",
+      "language": "sql",
+      "lines": 5
     }
   }
 }
