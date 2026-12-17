@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:17:47.373Z",
+  "generated_at": "2026-12-17T05:45:09.122Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -332,6 +332,19 @@
       "last_pushed_at": "2026-12-15T10:17:46.286Z",
       "language": "python",
       "lines": 18
+    },
+    "lab:9ff596ea-672e-4101-9ce4-0856c55b62c9": {
+      "kind": "lab",
+      "id": "9ff596ea-672e-4101-9ce4-0856c55b62c9",
+      "title": "Fit Linear Regression with Autograd",
+      "difficulty": "medium",
+      "category": "PyTorch Fundamentals",
+      "url": "https://www.deep-ml.com/labs/9ff596ea-672e-4101-9ce4-0856c55b62c9",
+      "path": "labs/9ff596ea-672e-4101-9ce4-0856c55b62c9-fit-linear-regression-with-autograd",
+      "first_solved_at": "2026-12-17T05:45:07.937Z",
+      "last_pushed_at": "2026-12-17T05:45:07.937Z",
+      "language": "python",
+      "lines": 40
     }
   }
 }
